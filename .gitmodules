@@ -1,0 +1,3 @@
+[submodule "docs/cursor-boilerplate"]
+	path = docs/cursor-boilerplate
+	url = https://github.com/lbliii/cursor-boilerplate.git
